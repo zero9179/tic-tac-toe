@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="./style.css" />
     <style>
       #reset {
+        margin-top: 10px;
         background: linear-gradient(180deg, #1a2442, #121a33);
         color: #e9eefc;
         font-weight: 600;
@@ -50,12 +51,25 @@
 
       <div id="game-outer-container">
         <div id="dashboard">
-          <h1 style="color: blue">
-            O<sup><span id="circle-count" style="color: black; font-size: 20px;"></span></sup>
-          </h1>
-          <h1 style="color: red">
-            X<sup><span id="cross-count" style="color: black; font-size: 20px;"></span></sup>
-          </h1>
+          <div id="winStatus" style="display: flex; gap: 2rem">
+            <h1 style="color: blue">
+              O<sup
+                ><span
+                  id="circle-count"
+                  style="color: black; font-size: 20px"
+                ></span
+              ></sup>
+            </h1>
+            <h1 style="color: red">
+              X<sup
+                ><span
+                  id="cross-count"
+                  style="color: black; font-size: 20px"
+                ></span
+              ></sup>
+            </h1>
+          </div>
+          <p onclick="refreshGame()" id="refresh">🔃</p>
         </div>
 
         <section id="game-container"></section>

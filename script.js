@@ -20,8 +20,9 @@ startGame();
 
 let click = true;
 let win = false;
-crosswin = 0;
-circlewin = 0;
+let crosswin = 0;
+let circlewin = 0;
+let lastWin = "";
 
 // All possible winning combinations
 const winPatterns = [
@@ -95,6 +96,8 @@ function checkWinner() {
         (cellA === "circle" ? "Blue" : "Red") + " wins!";
       win = true;
 
+      //set lastWinner
+      lastWin = cellA;
       if (cellA === "circle") {
         circlewin += 1;
         circleCount.textContent = circlewin;
@@ -108,7 +111,7 @@ function checkWinner() {
       setTimeout(() => {
         gameContainer.innerHTML = "";
         count = 0;
-        click = true;
+        // click = true;
         win = false;
         displayWinner.textContent = "Tic-tac-Toe";
         startGame();
@@ -123,11 +126,23 @@ function resetGame() {
   displayWinner.textContent = "Tic-tac-Toe";
   count = 0;
   click = true;
+  circlewin = 0;
+  crosswin = 0;
   win = false;
+  lastWin = ""
   startGame();
 }
-
-
+function refreshGame() {
+  gameContainer.innerHTML = "";
+  count = 0;
+  // click = true;
+  if (lastWin === "circle") {
+    click = false;
+  } else {
+    click = true;
+  }
+  startGame();
+}
 
 function drawWinningLine(patternIndex) {
   const line = document.createElement("div");

@@ -17,19 +17,29 @@ body {
   height: 100%;
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 1rem;
   justify-content: center;
   align-items: center;
   color: white;
-  transition:  0.5s ease-in-out;
+  transition: 0.5s ease-in-out;
 }
-#dashboard{
-  padding-left: 10px;
+#dashboard {
+  padding: 0px 10px;
   display: flex;
-  gap:2rem;
+  justify-content: space-between;
+  align-items: center;
+}
+#refresh {
+  font-size: 1.5rem;
+}
+#refresh:hover {
+  filter: brightness(1.1);
+  cursor: pointer;
+}
+#refresh:active {
+  transform: translateY(1px);
 }
 #game-container {
-    
   position: relative;
   width: fit-content;
   display: grid;
@@ -41,19 +51,19 @@ body {
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
   transition: transform 0.3s ease;
 }
-.reset-btn{
-    font-size:1rem;
-    font-weight: bolder;
-    padding:2px 4px;
-    border-radius: 8px;
-    margin: auto;
-    display: block;
-    outline:none;
-    border:2px solid black;
-    background: rgb(44, 182, 182);
+.reset-btn {
+  font-size: 1rem;
+  font-weight: bolder;
+  padding: 2px 4px;
+  border-radius: 8px;
+  margin: auto;
+  display: block;
+  outline: none;
+  border: 2px solid black;
+  background: rgb(44, 182, 182);
 }
 .reset-btn:hover {
-    background: cyan;
+  background: cyan;
 }
 /* #game-container:hover {
   transform: scale(1.03);
@@ -104,6 +114,5 @@ body {
   border-radius: 4px;
   z-index: 5;
   transition: transform 0.6s ease-in-out;
-  transform: scale(0);   /* start invisible */
-  
+  transform: scale(0); /* start invisible */
 }
