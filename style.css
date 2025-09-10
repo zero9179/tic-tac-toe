@@ -23,22 +23,27 @@ body {
   color: white;
   transition: 0.5s ease-in-out;
 }
+
 #dashboard {
   padding: 0px 10px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 #refresh {
   font-size: 1.5rem;
-}
-#refresh:hover {
-  filter: brightness(1.1);
   cursor: pointer;
 }
+
+#refresh:hover {
+  filter: brightness(1.1);
+}
+
 #refresh:active {
   transform: translateY(1px);
 }
+
 #game-container {
   position: relative;
   width: fit-content;
@@ -50,7 +55,9 @@ body {
   border-radius: 20px;
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
   transition: transform 0.3s ease;
+  max-width: 90vw; /* make it responsive */
 }
+
 .reset-btn {
   font-size: 1rem;
   font-weight: bolder;
@@ -62,12 +69,10 @@ body {
   border: 2px solid black;
   background: rgb(44, 182, 182);
 }
+
 .reset-btn:hover {
   background: cyan;
 }
-/* #game-container:hover {
-  transform: scale(1.03);
-} */
 
 .divStyle {
   height: 100px;
@@ -102,17 +107,39 @@ body {
   transition: transform 0.3s ease;
 }
 
-.circle:hover,
+/* .circle:hover,
 .cross:hover {
   transform: rotate(10deg) scale(1.2);
-}
+} */
 
 .win-line {
   position: absolute;
   background: yellow;
-  /* background: black; */
   border-radius: 4px;
   z-index: 5;
   transition: transform 0.6s ease-in-out;
   transform: scale(0); /* start invisible */
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .divStyle {
+    height: 70px;
+    width: 70px;
+  }
+  .circle,
+  .cross {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .divStyle {
+    height: 60px;
+    width: 60px;
+  }
+  .circle,
+  .cross {
+    font-size: 2.5rem;
+  }
 }
