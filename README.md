@@ -55,20 +55,18 @@ This is a simple, responsive **Tic-Tac-Toe** game built using **HTML, CSS, and J
 - CSS3 for styling and responsive design
 - JavaScript (ES6) for game logic and DOM manipulation
 
-## Future Enhancements
+<!-- ## Future Enhancements
 
 - Add AI opponent for single-player mode.
 - Add sound effects for clicks, wins, and draws.
 - Save high scores in local storage.
 - Enable drag-and-drop support for placing marks.
-- Enhance animations for winning lines.
+- Enhance animations for winning lines. -->
 
 ## Screenshots
 
-![Screenshot](./assets/Screenshot.png)  
-*Replace with an actual screenshot if needed.*
+![Screenshot](assets/Screenshot.png)  
 
-## License
+## Live Demo : https://zero9179.github.io/tic-tac-toe/
 
-This project is open-source and free to use.
 
